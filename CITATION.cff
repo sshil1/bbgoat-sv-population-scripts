@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these scripts, please cite the manuscript and this repository."
+title: "Population-analysis scripts for structural variants in the Black Bengal goat"
+authors:
+  - family-names: Shil
+    given-names: Sharadindu
+    orcid: "https://orcid.org/0000-0002-6167-2244"
+license: MIT
+repository-code: "https://github.com/sshil1/bbgoat-sv-population-scripts"
